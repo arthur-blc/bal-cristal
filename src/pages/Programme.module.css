@@ -1,0 +1,144 @@
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #c9a84c;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: #c4b5a0;
+}
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: #3d1515;
+  transform: translateX(-50%);
+}
+
+.item {
+  display: flex;
+  position: relative;
+  width: 100%;
+}
+
+.itemLeft { justify-content: flex-start; }
+.itemRight { justify-content: flex-end; }
+
+.itemLeft .itemCard { margin-right: calc(50% + 2rem); }
+.itemRight .itemCard { margin-left: calc(50% + 2rem); }
+
+.itemDot {
+  position: absolute;
+  left: 50%;
+  top: 1.25rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #c9a84c;
+  border: 3px solid #1a0a0a;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.itemCard {
+  background: #2d1515;
+  border: 1px solid #3d1515;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  flex: 1;
+  max-width: calc(50% - 2rem);
+}
+
+.itemCardHighlight {
+  border-color: #8b1a1a;
+  box-shadow: 0 0 20px #8b1a1a30;
+}
+
+.time {
+  display: inline-block;
+  font-size: 0.8rem;
+  background: #3d1515;
+  color: #c4b5a0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.timeHighlight {
+  background: #8b1a1a;
+  color: #f5f0e8;
+}
+
+.itemCard h3 {
+  font-size: 1rem;
+  color: #c9a84c;
+  margin-bottom: 0.25rem;
+}
+
+.itemCard p {
+  font-size: 0.875rem;
+  color: #c4b5a0;
+  line-height: 1.5;
+}
+
+.highlights {
+  margin-top: 4rem;
+  background: #2d1515;
+  border: 1px solid #3d1515;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.highlights h3 {
+  font-size: 1.5rem;
+  color: #c9a84c;
+  margin-bottom: 2rem;
+}
+
+.highlightGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.highlightGrid div span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #8b1a1a;
+  margin-bottom: 0.25rem;
+}
+
+.highlightGrid div p {
+  font-size: 0.875rem;
+  color: #c4b5a0;
+}
+
+@media (max-width: 640px) {
+  .line { left: 20px; }
+  .itemLeft, .itemRight { justify-content: flex-start; }
+  .itemLeft .itemCard, .itemRight .itemCard { margin-left: 50px; margin-right: 0; max-width: 100%; }
+  .itemDot { left: 20px; }
+}
